@@ -1,0 +1,15 @@
+# Secrets and local configuration — never commit
+.env
+
+# Runtime data (real customers, DMs, bookings) — never commit
+data.json
+data.json.tmp
+backup-status.json
+uploads/
+
+# Dependencies / logs / OS noise
+node_modules/
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db

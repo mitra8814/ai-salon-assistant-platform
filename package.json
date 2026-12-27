@@ -1,0 +1,27 @@
+{
+  "name": "ai-salon-assistant-platform",
+  "version": "1.0.0",
+  "description": "AI-powered Instagram assistant and business panel for beauty salons: handbook-grounded DM reply drafts, page and competitor analysis, weekly content plans, schedule and customer tools. Node.js, zero runtime dependencies.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/smoke.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "instagram",
+    "salon",
+    "assistant",
+    "content-planning",
+    "webhook",
+    "sse",
+    "nodejs",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "private": false
+}

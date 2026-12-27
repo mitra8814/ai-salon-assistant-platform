@@ -1,0 +1,12 @@
+/* Privacy page styles (extracted from privacy.html). */
+@font-face { font-family: "Vazirmatn"; src: url("/fonts/Vazirmatn-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Vazirmatn"; src: url("/fonts/Vazirmatn-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+:root { --bg: #f6f6f8; --fg: #17161c; --muted: #636069; --accent: #5b3fe0; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: "Vazirmatn", Tahoma, sans-serif; line-height: 1.9; font-size: 17px; }
+main { width: min(720px, 100%); margin-inline: auto; padding: 28px 16px 48px; }
+h1 { font-size: 32px; line-height: 1.4; margin: 12px 0; }
+h2 { font-size: 21px; margin: 26px 0 4px; }
+p, ul { margin: 0 0 10px; }
+ul { padding-inline-start: 22px; }
+a { color: var(--accent); }
+.back { font-size: 15px; }

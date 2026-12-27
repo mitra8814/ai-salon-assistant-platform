@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>مدیریت یارا</title>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/Vazirmatn-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/admin.css?v=__ASSET_VERSION__">
+</head>
+<body>
+<div class="wrap">
+  <aside class="card">
+    <h1>مدیریت یارا</h1>
+    <form id="newSalon" class="stack">
+      <div><label for="newName">سالن جدید</label><input id="newName" placeholder="نام سالن"></div>
+      <button class="btn primary">ساختن پنل تست</button>
+    </form>
+    <div class="salons" id="salons"></div>
+    <button class="btn primary" id="dashBtn" style="margin-top:12px;width:100%">داشبورد</button>
+    <button class="btn" id="boxStatus" style="margin-top:12px;width:100%">وضعیت اتصال BoxAPI</button>
+  </aside>
+  <main id="detail" class="stack"><div class="card muted">یک سالن را انتخاب کنید یا بسازید.</div></main>
+</div>
+
+<script src="/assets/js/admin.js?v=__ASSET_VERSION__"></script>
+</body>
+</html>
+
